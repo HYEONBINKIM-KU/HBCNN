@@ -1,3 +1,6 @@
+Repository note: The outputs/ checkpoints are not included in the repository file tree.
+Download Supplementary_Code.zip from https://github.com/HYEONBINKIM-BBN/HBCNN/releases/tag/v1.0 for the complete package. Extract it and keep outputs/ alongside the notebooks and Python modules.
+
 Supplementary_Code README
 =========================
 
